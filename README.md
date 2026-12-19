@@ -2,7 +2,7 @@
 
 ![timberverdict demo](examples/demo.png)
 
-Table, bed or bookshelf dimensions in, cut list and board layout out. One tiny pure-Rust binary (458 KB, zero crates,
+Table, bed or bookshelf dimensions in, cut list and board layout out. One tiny pure-Rust binary (469 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
